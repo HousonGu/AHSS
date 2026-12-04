@@ -1,7 +1,5 @@
 # AHSS: Activity-Conditioned Historical Source Selection
 
-Official implementation for **"Choosing Between Own-Series and Peer History for Retail Sales Forecasting under Rare Activity Combinations"**.
-
 ## Overview
 
 **AHSS** is a three-stage seven-day retail sales forecasting framework that dynamically selects between own-series history and peer-group history for each forecast week without retraining the base forecaster:
